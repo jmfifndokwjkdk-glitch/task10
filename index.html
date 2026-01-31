@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاسبات متنوعة</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>حاسبات متنوعة</h1>
+
+    <!-- حاسبة اشتراك الجيم -->
+    <section id="gym">
+        <h2>حاسبة اشتراك الجيم</h2>
+        <form id="gym-form">
+            <label for="months">عدد الشهور:</label>
+            <input type="number" id="months" min="1" required><br><br>
+
+            <label for="trainer">مدرب شخصي:</label>
+            <input type="checkbox" id="trainer"><br><br>
+
+            <button type="button" onclick="calculateGym()">احسب</button>
+        </form>
+        <p id="gym-result"></p>
+    </section>
+
+    <!-- حاسبة الشراء أونلاين -->
+    <section id="checkout">
+        <h2>حاسبة الشراء أونلاين</h2>
+        <form id="checkout-form">
+            <label for="price">سعر المنتج:</label>
+            <input type="number" id="price" min="0" step="0.01" required><br><br>
+
+            <label for="quantity">الكمية:</label>
+            <input type="number" id="quantity" min="1" required><br><br>
+
+            <label for="discount">نسبة الخصم (%):</label>
+            <input type="number" id="discount" min="0" max="100" step="0.01"><br><br>
+
+            <button type="button" onclick="calculateCheckout()">احسب</button>
+        </form>
+        <p id="checkout-result"></p>
+    </section>
+
+    <!-- حاسبة فاتورة الكهرباء -->
+    <section id="electricity">
+        <h2>حاسبة فاتورة الكهرباء</h2>
+        <form id="electricity-form">
+            <label for="consumption">الاستهلاك (كيلو وات):</label>
+            <input type="number" id="consumption" min="0" required><br><br>
+
+            <label for="service">رسوم الخدمة:</label>
+            <input type="checkbox" id="service"><br><br>
+
+            <button type="button" onclick="calcElectricity()">احسب</button>
+        </form>
+        <p id="result"></p>
+    </section>
+
+    <script src="./index.js"></script>
+    <script src="./jooo.js"></script>
+    <script src="./joo.js"></script>
+    <script src="./gym.js"></script>
+</body>
+</html>
